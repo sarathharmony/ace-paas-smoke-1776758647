@@ -1,0 +1,12 @@
+{
+  "description": "paas-smoke-app — a parent app built with ACE.",
+  "instance_init": {
+    "setup_script": "ace-setup.sh"
+  },
+  "name": "paas-smoke-app",
+  "parentApp": {
+    "mode": "build"
+  },
+  "services": [],
+  "version": 3
+}

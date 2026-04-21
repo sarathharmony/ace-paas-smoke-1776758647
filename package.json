@@ -1,0 +1,14 @@
+{
+  "dependencies": {
+    "@ace/devlay-oss": "^0.1.0"
+  },
+  "description": "Parent app scaffold — extend via DevLay Master.",
+  "name": "paas-smoke-app",
+  "packageManager": "pnpm@9.0.0",
+  "private": true,
+  "scripts": {
+    "dev": "devlay",
+    "setup": "bash ace-setup.sh"
+  },
+  "version": "0.1.0"
+}
